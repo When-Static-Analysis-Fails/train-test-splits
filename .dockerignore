@@ -1,0 +1,4 @@
+**/*.pkl
+.venv/
+raw_dataset/
+splitted_dataset*/
